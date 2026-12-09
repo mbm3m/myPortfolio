@@ -1,183 +1,280 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mohammad Bandar Almotawa - Software Engineer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohammad Almotawa — Backend Engineer</title>
+  <meta name="description" content="Mohammad Almotawa — backend engineer building payment systems in Riyadh. C#, .NET, PostgreSQL, RabbitMQ.">
+  <meta property="og:title" content="Mohammad Almotawa — Backend Engineer">
+  <meta property="og:description" content="I build the systems that move money.">
+  <meta name="theme-color" content="#06070a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
 </head>
-<body class="light">
-    <!-- Navigation -->
-    <header class="header">
-        <nav class="nav container">
-            <a href="#" class="nav-logo"></a>
-            <div class="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#education" class="nav-link">Education</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <i class="fas fa-moon"></i>
-                </button>
-            </div>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </nav>
-    </header>
+<body>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"><span></span></div>
 
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="container">
-                <h1 class="hero-title">Mohammad Bandar Almotawa</h1>
-                <h2 class="hero-subtitle">Software Engineer</h2>
-                <div class="social-links">
-                    <a href="https://github.com/mbm3m" target="_blank" rel="noopener noreferrer">
-                        <i class="fab fa-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/mohammad-almotawa-4310a5351/" target="_blank" rel="noopener noreferrer">
-                        <i class="fab fa-linkedin"></i>
-                    </a>
-                </div>
-            </div>
-        </section>
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Home"><span class="logo-mark">M</span><span class="logo-text">almotawa</span></a>
+    <nav>
+      <a href="#craft">What I do</a>
+      <a href="#experience">Experience</a>
+      <a href="#work">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+  </header>
 
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <p class="about-text">
-                    Motivated Software Engineer with experience in web and mobile development. 
-                    Studying at KFUPM and a Fuel Program Trainee at Saudi Digital Academy. 
-                    Passionate about building scalable applications and exploring cloud technologies. 
-                    Skilled in problem-solving and eager to contribute to impactful, real-world projects.
-                </p>
-            </div>
-        </section>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow"><span class="live-dot"></span>Backend Engineer · Fintech · Riyadh</p>
+        <h1 class="hero-title">
+          <span class="line"><span>I build the systems</span></span>
+          <span class="line"><span>that <em>move money.</em></span></span>
+        </h1>
+        <p class="hero-sub">
+          I'm <strong>Mohammad Almotawa</strong>, a backend engineer at HALA.
+          I design services end to end, and I change live payment systems
+          without breaking the merchants who depend on them.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary magnetic">See my work <span aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn-ghost magnetic">Get in touch</a>
+        </div>
+        <p class="hero-tip"><span>tip</span> click anywhere to send a burst of payments through the system</p>
+      </div>
 
-        <!-- Education Section -->
-        <section id="education" class="section scroll-reveal">
-            <h2 class="section-title">Education</h2>
-            <div class="education-timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>King Fahd University of Petroleum and Minerals (KFUPM)</h3>
-                        <p class="timeline-date">2020 - 2025</p>
-                        <p class="timeline-description">
-                            Bachelor of Science - BS, Computer Software Engineering</p>
-                        <!-- <ul class="timeline-details">
-                            <li>Relevant coursework in Web Development, Data Structures, and Algorithms</li>
-                            <li>GPA: 3.8/4.0</li>
-                            <li>Member of Computer Science Club</li>
-                        </ul> -->
-                    </div>
-                </div>
-                
-                <!-- <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Online Certifications</h3>
-                        <p class="timeline-date">2022 - Present</p>
-                        <p class="timeline-description">Professional Development</p>
-                        <ul class="timeline-details">
-                            <li>Full Stack Web Development (Udemy)</li>
-                            <li>React & Next.js Masterclass</li>
-                            <li>Advanced JavaScript Concepts</li>
-                        </ul>
-                    </div>
-                </div> -->
-            </div>
-        </section>
+      <aside class="bus" aria-label="Live event log (decorative)">
+        <div class="bus-head">
+          <span class="bus-dots"><i></i><i></i><i></i></span>
+          <span>rabbitmq · live</span>
+          <span class="bus-rate"><b id="rate">0</b> msg/s</span>
+        </div>
+        <ol id="bus-log"></ol>
+      </aside>
 
-        <!-- Skills Section -->
-        <section id="skills" class="section section-alt">
-            <div class="container">
-                <h2 class="section-title">Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">Python</div>
-                    <div class="skill-card">Java</div>
-                    <div class="skill-card">JavaScript</div>
-                    <div class="skill-card">HTML</div>
-                    <div class="skill-card">CSS</div>
-                    <div class="skill-card">Figma</div>
-                    <div class="skill-card">Node.js</div>
-                    <div class="skill-card">MongoDB</div>
-                    <div class="skill-card">Mongoose</div>
-                    <div class="skill-card">C#</div>
-                    <div class="skill-card">.NET</div>
-                    <div class="skill-card">GitHub</div>
-                    <div class="skill-card">Python Data Science</div>
-                    <div class="skill-card">Flutter</div>
-                </div>
-            </div>
-        </section>
+      <div class="scroll-hint" aria-hidden="true"><span></span>scroll</div>
+    </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <div class="container">
-                <h2 class="section-title">Projects</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <h3>ProductivityLog</h3>
-                        <p>A web app enhancing transparency in student group projects.</p>
-                        <a href="https://github.com/mbm3m/productivityCabin" target="_blank" rel="noopener noreferrer" class="project-link">
-                            View Project <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                    <div class="project-card">
-                        <h3>Cybersecurity Project</h3>
-                        <p>Simulated UDP-based attacks on NTP service using Caldera, with threat monitoring via Wazuh SIEM.</p>
-                        <div class="project-tags">
-                            <span>Caldera</span>
-                            <span>DDOSPOT</span>
-                            <span>Wazuh SIEM</span>
-                            <span>MITRE ATT&CK TTPs</span>
-                        </div>
-                    </div>
-                    <div class="project-card">
-                        <h3>File Explorer</h3>
-                        <p>A .NET application for browsing and visualizing folder structures with interactive charts.</p>
-                        <div class="project-tags">
-                            <span>.NET</span>
-                            <span>C#</span>
-                            <span>WPF</span>
-                            <a href="https://github.com/mbm3m/file-explorer" target="_blank" rel="noopener noreferrer" class="project-link">
-                                View Project <i class="fab fa-github"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <!-- STATEMENT -->
+    <section class="statement" data-reveal>
+      <p>
+        Every node behind this page is a service. Every spark is a message.
+        <span class="muted">That's my day job: making sure every message arrives exactly where it should, even while the system is changing.</span>
+      </p>
+    </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section section-alt">
-            <div class="container">
-                <h2 class="section-title">Contact</h2>
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                        <a href="mailto:m.b.almotawa@hotmail.com">m.b.almotawa@hotmail.com</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-phone"></i>
-                        <a href="tel:+966560001589">+966560001589</a>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fas fa-map-marker-alt"></i>
-                        <span>Riyadh, Saudi Arabia</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
+    <!-- WHAT I DO -->
+    <section id="craft" class="section">
+      <div class="section-head" data-reveal>
+        <span class="section-index">01</span>
+        <h2 data-scramble>What I do</h2>
+      </div>
+      <div class="craft-grid">
+        <article class="card craft" data-reveal>
+          <span class="craft-icon">{ }</span>
+          <h3>Services, end to end</h3>
+          <p>New backend services from an empty repo to production: API design, data model, tests, and release.</p>
+        </article>
+        <article class="card craft" data-reveal>
+          <span class="craft-icon">⇄</span>
+          <h3>Event-driven systems</h3>
+          <p>Services that talk through RabbitMQ and clear event contracts, so each one can change on its own.</p>
+        </article>
+        <article class="card craft" data-reveal>
+          <span class="craft-icon">◈</span>
+          <h3>Risk &amp; eligibility</h3>
+          <p>The checks that decide what a merchant is allowed to do, written to fail safe when something goes wrong.</p>
+        </article>
+        <article class="card craft" data-reveal>
+          <span class="craft-icon">↻</span>
+          <h3>Change without downtime</h3>
+          <p>Large backward-compatible changes across many live services. Old clients keep working while new ones move over.</p>
+        </article>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <!-- PRINCIPLES -->
+    <section class="principles" data-reveal>
+      <span>Correct.</span>
+      <span>Easy to understand.</span>
+      <span>Safe to change.</span>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head" data-reveal>
+        <span class="section-index">02</span>
+        <h2 data-scramble>Experience</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-rail"><span></span></div>
+
+        <article class="role" data-reveal>
+          <div class="role-meta">
+            <span class="role-date">Jun 2026 — Now</span>
+            <span class="role-place">Riyadh</span>
+          </div>
+          <div class="role-body">
+            <h3>Backend Software Engineer <span class="at">@ HALA</span></h3>
+            <p>Payments platform: POS, SoftPOS, cards, payment links, and cash-in.</p>
+            <ul>
+              <li>Design and build new backend services end to end, from API and data model to tests and production release.</li>
+              <li>Build event-driven integrations between services with RabbitMQ and shared event contracts.</li>
+              <li>Implement risk and eligibility checks that control what merchants can use.</li>
+              <li>Deliver large backward-compatible changes across many live services.</li>
+              <li>Investigate and fix production issues across services and shared libraries.</li>
+            </ul>
+            <div class="tags"><span>C#</span><span>.NET</span><span>PostgreSQL</span><span>MongoDB</span><span>RabbitMQ</span><span>Docker</span><span>GitLab CI</span></div>
+          </div>
+        </article>
+
+        <article class="role" data-reveal>
+          <div class="role-meta">
+            <span class="role-date">Feb 2026 — Jun 2026</span>
+            <span class="role-place">Riyadh</span>
+          </div>
+          <div class="role-body">
+            <h3>Software Engineer / Scrum Master <span class="at">@ stc</span></h3>
+            <ul>
+              <li>Ran Scrum ceremonies for engineering teams: planning, refinement, stand-ups, retros.</li>
+              <li>Coordinated cross-functional teams to hit sprint goals and removed blockers.</li>
+            </ul>
+            <div class="tags"><span>Scrum</span><span>Agile delivery</span></div>
+          </div>
+        </article>
+
+        <article class="role" data-reveal>
+          <div class="role-meta">
+            <span class="role-date">Jun 2025 — Sep 2025</span>
+            <span class="role-place">Riyadh</span>
+          </div>
+          <div class="role-body">
+            <h3>Full-Stack Engineering Intern <span class="at">@ Wadaie</span></h3>
+            <ul>
+              <li>Built full-stack features from API design to UI behavior.</li>
+              <li>Backend in C#, .NET, EF Core, and PostgreSQL with CQRS and REST. Frontend in Angular and TypeScript.</li>
+            </ul>
+            <div class="tags"><span>.NET</span><span>EF Core</span><span>PostgreSQL</span><span>CQRS</span><span>Angular</span><span>Redis</span><span>Grafana</span></div>
+          </div>
+        </article>
+
+        <article class="role" data-reveal>
+          <div class="role-meta">
+            <span class="role-date">2020 — 2025</span>
+            <span class="role-place">Dhahran</span>
+          </div>
+          <div class="role-body">
+            <h3>B.Sc. Software Engineering <span class="at">@ KFUPM</span></h3>
+            <p>Plus a 60-hour Cloud Engineering (AWS) course at Tuwaiq Academy, and the Saudi Digital Academy Fuel program.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="work" class="section">
+      <div class="section-head" data-reveal>
+        <span class="section-index">03</span>
+        <h2 data-scramble>Projects</h2>
+      </div>
+
+      <div class="work-grid">
+        <a class="card project project-wide" href="https://github.com/mbm3m/myPortfolio" target="_blank" rel="noopener" data-reveal>
+          <span class="project-no">P/01</span>
+          <h3>This website</h3>
+          <p>A real-time Three.js scene of an event-driven system. Services are nodes, RabbitMQ is the broker in the middle, and every message is a spark of light. The event log on the first screen is driven by the scene: it prints a line each time a message arrives.</p>
+          <div class="tags"><span>Three.js</span><span>WebGL</span><span>GLSL</span><span>No framework</span></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card project" href="https://github.com/mbm3m/file-explorer" target="_blank" rel="noopener" data-reveal>
+          <span class="project-no">P/02</span>
+          <h3>File Explorer</h3>
+          <p>A .NET desktop app to browse folder structures and see them in interactive charts.</p>
+          <div class="tags"><span>C#</span><span>.NET</span><span>WPF</span></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="card project" href="https://github.com/mbm3m/productivityCabin" target="_blank" rel="noopener" data-reveal>
+          <span class="project-no">P/03</span>
+          <h3>ProductivityLog</h3>
+          <p>A web app that makes student group projects transparent: who did what, and when.</p>
+          <div class="tags"><span>Web app</span><span>JavaScript</span></div>
+          <span class="project-arrow" aria-hidden="true">↗</span>
+        </a>
+        <article class="card project" data-reveal>
+          <span class="project-no">P/04</span>
+          <h3>Attack &amp; detect lab</h3>
+          <p>Simulated UDP-based attacks on an NTP service with Caldera, and caught them with Wazuh SIEM mapped to MITRE ATT&amp;CK.</p>
+          <div class="tags"><span>Caldera</span><span>Wazuh</span><span>MITRE ATT&amp;CK</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="section">
+      <div class="section-head" data-reveal>
+        <span class="section-index">04</span>
+        <h2 data-scramble>Stack</h2>
+      </div>
+      <div class="stack" data-reveal>
+        <div class="stack-row"><span class="stack-label">Backend</span><div class="chips"><span>C#</span><span>.NET</span><span>ASP.NET Core</span><span>EF Core</span><span>REST APIs</span><span>CQRS</span></div></div>
+        <div class="stack-row"><span class="stack-label">Messaging</span><div class="chips"><span>RabbitMQ</span><span>Event-driven architecture</span><span>Event contracts</span></div></div>
+        <div class="stack-row"><span class="stack-label">Data</span><div class="chips"><span>PostgreSQL</span><span>MongoDB</span><span>Redis</span></div></div>
+        <div class="stack-row"><span class="stack-label">Ops</span><div class="chips"><span>Docker</span><span>GitLab CI</span><span>Git</span><span>Grafana</span></div></div>
+        <div class="stack-row"><span class="stack-label">Also</span><div class="chips"><span>Angular</span><span>TypeScript</span><span>Flutter</span><span>Python</span><span>Three.js</span></div></div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>payment.authorized</span><span>terminal.linked</span><span>risk.checked</span><span>eligibility.evaluated</span><span>ledger.posted</span><span>merchant.notified</span>
+        <span>payment.authorized</span><span>terminal.linked</span><span>risk.checked</span><span>eligibility.evaluated</span><span>ledger.posted</span><span>merchant.notified</span>
+      </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head" data-reveal>
+        <span class="section-index">05</span>
+        <h2 data-scramble>Contact</h2>
+      </div>
+      <p class="contact-title" data-reveal>Building something<br>that <em>has to work?</em></p>
+      <div class="contact-row" data-reveal>
+        <button class="email magnetic" id="copy-email" data-email="m.b.almotawa@hotmail.com">
+          <span class="email-text">m.b.almotawa@hotmail.com</span>
+          <span class="email-hint">click to copy</span>
+        </button>
+      </div>
+      <div class="socials" data-reveal>
+        <a href="https://www.linkedin.com/in/mohammad-almotawa-4310a5351/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/mbm3m" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="mailto:m.b.almotawa@hotmail.com">Email ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year">2026</span> Mohammad Almotawa</span>
+    <span>Hand-built with Three.js. No templates.</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <script type="module" src="scene.js"></script>
 </body>
-</html> 
+</html>
